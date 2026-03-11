@@ -17,11 +17,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
   
-  <!-- Styles -->
-  <link rel="stylesheet" href="{{ asset('css/style.css') }}" />
-  
-  <!-- Scripts -->
+  <!-- Scripts & Styles -->
   @vite(['resources/css/app.css', 'resources/js/app.js'])
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="{{ asset('css/style.css') }}" />
 </head>
 <body>
 
